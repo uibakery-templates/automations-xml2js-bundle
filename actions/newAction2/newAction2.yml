@@ -1,0 +1,57 @@
+id: '17558505405130.00567307535003736'
+kind: automation
+name: newAction2
+nameConfigured: false
+steps:
+  - id: '17558505419390.44132359560981504'
+    type: customAsyncCode
+    name: xml2js
+    params:
+      - type: asyncCode
+        value: ./xml2js.js
+        valueType: interpolatedValue
+        interpolationType: code
+    level: 0
+    fallthroughError: false
+    isChanged: true
+    nameConfigured: true
+  - id: '17558546440910.053136063789725685'
+    type: customAsyncCode
+    name: code2
+    params:
+      - type: asyncCode
+        value: ./code2.js
+        valueType: interpolatedValue
+        interpolationType: code
+    level: 0
+    fallthroughError: false
+    isChanged: true
+mode: manual
+modeConfigured: false
+parentId: null
+defaultParams: |-
+  {
+    customParam: 'Hello World!',
+  }
+automation:
+  workflowId: '17558505405130.00567307535003736'
+  key: 08ab2f26-20dc-4b19-82a2-6f9de01f340b
+  cron: 0 * * * *
+  cronEnabled: false
+  webhookEnabled: true
+  timezone: Europe/Vilnius
+  notificationEnabled: false
+config:
+  shouldConfirm: false
+  confirmMessage: Are you sure you'd like to proceed with "{{actions.newAction2.name}}"?
+  showSuccessToast: false
+  successToast: Action "{{actions.newAction2.name}}" successfully executed
+  successToastDuration: '3000'
+  successToastHideByClick: false
+  showErrorToast: true
+  errorToast: Action "{{actions.newAction2.name}}" has failed
+  errorToastDuration: '3000'
+  errorToastHideByClick: false
+  delay: '0'
+  runWhenFirstReferenced: true
+  preserveStateOnPageChange: true

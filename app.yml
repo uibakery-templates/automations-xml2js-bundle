@@ -1,0 +1,16 @@
+metadata:
+  favicon: ''
+  title: Automations
+  description: null
+  breakpoints: []
+  rendererCachingEnabled: 'true'
+  skipDepsComparisonInCompilerCache: 'true'
+appSettings:
+  properties:
+    defaultData: '{}'
+  actions: {}
+  gridVersion: 2
+  density: default
+  hideRenderCachingSettings: 'true'
+internalType: automation
+id: zMBoHl2Aue
